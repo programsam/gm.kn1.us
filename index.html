@@ -4,19 +4,19 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Gato Maestro | Funk · Fusion · Jam</title>
-  <meta name="description" content="Gato Maestro — Funk, Fusion & Jam from North Carolina. Stream our music on Spotify, Apple Music, YouTube, and follow us for upcoming shows.">
+  <meta name="description" content="Gato Maestro — Funk, Fusion & Jam from Durham, NC. Stream our music on Spotify, Apple Music, YouTube, and follow us for upcoming shows.">
 
   <!-- Open Graph / Social Sharing Meta Tags -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="Gato Maestro | Listen & Follow">
-  <meta property="og:description" content="Funk · Fusion · Jam · North Carolina. Stream our tracks, watch live sets, and check upcoming shows.">
-  <meta property="og:url" content="https:/gm.kn1.us">
+  <meta property="og:description" content="Funk · Fusion · Jam · Durham, NC. Stream our tracks, watch live sets, and check upcoming shows.">
+  <meta property="og:url" content="https://gm.kn1.us/">
   <meta property="og:image" content="https://gm.kn1.us/logo.jpg">
 
   <!-- Twitter Card Meta Tags -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Gato Maestro | Listen & Follow">
-  <meta name="twitter:description" content="Funk · Fusion · Jam · North Carolina.">
+  <meta name="twitter:description" content="Funk · Fusion · Jam · Durham, NC">
   <meta name="twitter:image" content="https://gm.kn1.us/logo.jpg">
 
   <!-- Structured Data (MusicGroup JSON-LD) to help disambiguate from the meme -->
@@ -25,11 +25,11 @@
     "@context": "https://schema.org",
     "@type": "MusicGroup",
     "name": "Gato Maestro",
-    "description": "Funk · Fusion · Jam · North Carolina.",
+    "description": "Funk · Fusion · Jam · Durham, North Carolina.",
     "genre": ["Funk", "Fusion", "Jam Band"],
     "location": {
       "@type": "Place",
-      "name": "North Carolina, USA"
+      "name": "Durham, North Carolina, USA"
     },
     "url": "https://gm.kn1.us/",
     "sameAs": [
@@ -130,11 +130,6 @@
       margin-bottom: 0.45rem;
     }
 
-    .tagline {
-      font-size: 0.95rem;
-      color: var(--text-secondary);
-    }
-
     /* Link Sections */
     .section {
       display: flex;
@@ -218,8 +213,104 @@
       border-color: rgba(255, 30, 0, 0.4);
     }
 
+    /* EPK / Press Kit Card */
+    .epk-card {
+      background-color: var(--surface-color);
+      border: 1px solid var(--border-color);
+      border-radius: 14px;
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .epk-summary {
+      font-size: 0.9rem;
+      font-style: italic;
+      color: var(--text-primary);
+      padding-left: 0.75rem;
+      border-left: 3px solid var(--accent);
+      line-height: 1.45;
+    }
+
+    .epk-bio {
+      font-size: 0.9rem;
+      color: #d4d4d4;
+      line-height: 1.6;
+    }
+
+    .epk-subheading {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+      margin-bottom: 0.4rem;
+    }
+
+    .epk-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      font-size: 0.88rem;
+      color: #d4d4d4;
+    }
+
+    .epk-list li {
+      display: flex;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding-bottom: 0.35rem;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .epk-list li:last-child {
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .epk-role {
+      color: var(--text-secondary);
+      text-align: right;
+      font-size: 0.84rem;
+    }
+
+    .epk-actions {
+      display: flex;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+    }
+
+    .copy-btn {
+      appearance: none;
+      background-color: var(--surface-hover);
+      color: var(--text-primary);
+      border: 1px solid var(--border-color);
+      border-radius: 10px;
+      padding: 0.55rem 0.9rem;
+      font-family: var(--font-stack);
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .copy-btn:hover {
+      border-color: var(--accent);
+      background-color: var(--accent-soft);
+    }
+
     /* Footer */
-    /* ... existing code ... -->
+    footer {
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+      padding-top: 0.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.2rem;
+    }
   </style>
 </head>
 <body>
@@ -233,7 +324,7 @@
           onerror="this.onerror=null;this.src='https://placehold.co/680x240/ffffff/121212?text=GATO+MAESTRO';"
         >
       </div>
-      <p class="tagline">Funk &middot; Fusion &middot; Jam &middot; North Carolina</p>
+      <p class="tagline">Funk &middot; Fusion &middot; Jam &middot; Durham, NC</p>
     </header>
 
     <!-- Primary Streaming Links -->
@@ -329,11 +420,53 @@
       </a>
     </section>
 
+    <!-- Electronic Press Kit (EPK) Section -->
+    <section class="section" id="epk" aria-label="Press Kit">
+      <h2 class="section-title">Press Kit (EPK)</h2>
+
+      <div class="epk-card">
+        <p class="epk-summary">
+          Durham, NC’s 5-piece groove machine—blending soul, funk, jazz improvisation, and singalong vocals.
+        </p>
+
+        <p class="epk-bio" id="full-bio">
+          Gato Maestro is a 5-piece groove machine fueled by soul and greased with funk. Originating in Durham, NC, the group came together to explore original ideas combining expressive improvisation, soulful vocals, and bone-shuddering groove. Deeply rooted in American soul, R&amp;B, jazz, and blues, their music pairs high-level instrumental interplay with a rich vocal sound built for audience singalongs. Key influences include Bill Withers, Stevie Wonder, Sam &amp; Dave, Snarky Puppy, Three Dog Night, Jaco Pastorius, and Wilson Pickett.
+        </p>
+
+        <div class="epk-actions">
+          <button class="copy-btn" type="button" onclick="copyBio(this)">Copy Bio</button>
+          <a class="copy-btn" href="mailto:maestrogatogato@gmail.com?subject=Booking%20%2F%20Press%20Inquiry%20-%20Gato%20Maestro" style="text-decoration: none;">Email for Booking</a>
+        </div>
+
+        <div>
+          <h3 class="epk-subheading">Personnel</h3>
+          <ul class="epk-list">
+            <li><span>[Name]</span><span class="epk-role">Vocals / Keys</span></li>
+            <li><span>[Name]</span><span class="epk-role">Guitar / Vocals</span></li>
+            <li><span>[Name]</span><span class="epk-role">Bass</span></li>
+            <li><span>[Name]</span><span class="epk-role">Drums</span></li>
+            <li><span>[Name]</span><span class="epk-role">[Instrument]</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
     <!-- Compact Footer -->
     <footer>
-      <p>North Carolina</p>
+      <p>Durham, NC</p>
       <p>&copy; 2026 Gato Maestro</p>
     </footer>
   </main>
+
+  <script>
+    function copyBio(btn) {
+      const text = document.getElementById('full-bio').innerText.trim();
+      navigator.clipboard.writeText(text).then(() => {
+        const original = btn.textContent;
+        btn.textContent = 'Copied!';
+        setTimeout(() => { btn.textContent = original; }, 1800);
+      });
+    }
+  </script>
 </body>
 </html>
