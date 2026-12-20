@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gato Maestro | Funk · Fusion · Jam</title>
+  <meta name="description" content="Gato Maestro — Funk, Fusion & Jam from North Carolina. Stream our music on Spotify, Apple Music, YouTube, and follow us for upcoming shows.">
+
+  <!-- Open Graph / Social Sharing Meta Tags -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Gato Maestro | Listen & Follow">
+  <meta property="og:description" content="Funk · Fusion · Jam · North Carolina. Stream our tracks, watch live sets, and check upcoming shows.">
+  <meta property="og:url" content="https://kn1.us/gm">
+  <meta property="og:image" content="https://kn1.us/gm/logo.jpg">
+
+  <!-- Twitter Card Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Gato Maestro | Listen & Follow">
+  <meta name="twitter:description" content="Funk · Fusion · Jam · North Carolina.">
+  <meta name="twitter:image" content="https://kn1.us/gm/logo.jpg">
+
+  <!-- Structured Data (MusicGroup JSON-LD) to help disambiguate from the meme -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MusicGroup",
+    "name": "Gato Maestro",
+    "description": "Funk · Fusion · Jam · North Carolina.",
+    "genre": ["Funk", "Fusion", "Jam Band"],
+    "location": {
+      "@type": "Place",
+      "name": "North Carolina, USA"
+    },
+    "url": "https://kn1.us/gm",
+    "sameAs": [
+      "https://open.spotify.com/",
+      "https://music.apple.com/",
+      "https://music.youtube.com/",
+      "https://music.amazon.com/",
+      "https://www.youtube.com/",
+      "https://www.facebook.com/"
+    ]
+  }
+  </script>
+
+  <!-- Pure Inline CSS — Zero External Dependencies -->
+  <style>
+    /* Reset & Box Sizing */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* Dark-Venue Color Palette & Typography */
+    :root {
+      --bg-color: #121212;
+      --surface-color: #1e1e1e;
+      --surface-hover: #292929;
+      --border-color: #2f2f2f;
+      --text-primary: #f4f4f4;
+      --text-secondary: #a3a3a3;
+      --accent: #ff1e00;
+      --accent-soft: rgba(255, 30, 0, 0.14);
+      --font-stack: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    html, body {
+      min-height: 100%;
+      background-color: var(--bg-color);
+      color: var(--text-primary);
+      font-family: var(--font-stack);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Centered Mobile-First Single-Column Container */
+    body {
+      display: flex;
+      justify-content: center;
+      padding: 2rem 1.25rem 3rem;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 420px;
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+
+    /* Header Section */
+    header {
+      text-align: center;
+      padding-top: 0.5rem;
+    }
+
+    /* Crisp White Rounded Card for logo.jpg */
+    .logo-card {
+      background-color: #ffffff;
+      border-radius: 16px;
+      padding: 1rem 1.25rem;
+      margin-bottom: 1rem;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .logo-card img {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-width: 340px;
+    }
+
+    .tagline {
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      letter-spacing: 0.03em;
+    }
+
+    h1 {
+      font-size: 2rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--text-primary);
+      margin-bottom: 0.45rem;
+    }
+
+    .tagline {
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+    }
+
+    /* Link Sections */
+    .section {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .section-title {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+      padding-left: 0.25rem;
+      margin-bottom: 0.1rem;
+    }
+
+    /* Large Thumb-Friendly Rounded Buttons */
+    .link-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      padding: 1rem 1.15rem;
+      background-color: var(--surface-color);
+      color: var(--text-primary);
+      text-decoration: none;
+      border: 1px solid var(--border-color);
+      border-radius: 14px;
+      font-size: 1rem;
+      font-weight: 600;
+      transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .link-btn:hover {
+      background-color: var(--surface-hover);
+      border-color: var(--accent);
+    }
+
+    .link-btn:active {
+      transform: scale(0.985);
+      background-color: var(--surface-hover);
+      border-color: var(--accent);
+    }
+
+    .btn-left {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+    }
+
+    .btn-icon {
+      width: 22px;
+      height: 22px;
+      flex-shrink: 0;
+      color: var(--accent);
+    }
+
+    .btn-subtext {
+      display: block;
+      font-size: 0.75rem;
+      font-weight: 400;
+      color: var(--text-secondary);
+      margin-top: 0.1rem;
+    }
+
+    .btn-arrow {
+      font-size: 1.1rem;
+      color: var(--text-secondary);
+      transition: transform 0.15s ease, color 0.15s ease;
+    }
+
+    .link-btn:hover .btn-arrow {
+      color: var(--accent);
+      transform: translateX(3px);
+    }
+
+    /* Subtle Highlight for Primary Booking / Featured Action */
+    .link-btn.accent-border {
+      border-color: rgba(255, 30, 0, 0.4);
+    }
+
+    /* Footer */
+    /* ... existing code ... -->
+  </style>
+</head>
+<body>
+  <main class="container">
+    <!-- Band Header -->
+    <header>
+      <div class="logo-card">
+        <img
+          src="logo.jpg"
+          alt="Gato Maestro"
+          onerror="this.onerror=null;this.src='https://placehold.co/680x240/ffffff/121212?text=GATO+MAESTRO';"
+        >
+      </div>
+      <p class="tagline">Funk &middot; Fusion &middot; Jam &middot; North Carolina</p>
+    </header>
+
+    <!-- Primary Streaming Links -->
+    <section class="section" aria-label="Streaming Platforms">
+      <h2 class="section-title">Stream Our Music</h2>
+
+      <a class="link-btn" href="https://open.spotify.com/" target="_blank" rel="noopener noreferrer">
+        <span class="btn-left">
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.59 14.42c-.18.3-.56.39-.86.21-2.36-1.44-5.33-1.77-8.83-.97-.34.08-.68-.13-.75-.47-.08-.34.13-.68.47-.75 3.83-.87 7.11-.5 9.76 1.12.3.18.39.56.21.86zm1.22-2.72c-.23.37-.71.49-1.08.26-2.7-1.66-6.82-2.14-10.01-1.17-.42.13-.86-.11-.99-.53-.13-.42.11-.86.53-.99 3.65-1.11 8.19-.57 11.29 1.34.37.23.49.71.26 1.09zm.11-2.83C14.68 8.95 9.33 8.77 6.24 9.71c-.5.15-1.03-.13-1.18-.63-.15-.5.13-1.03.63-1.18 3.55-1.08 9.46-.87 13.19 1.35.45.27.59.85.32 1.3-.27.44-.85.59-1.28.32z"/>
+          </svg>
+          <span>Spotify</span>
+        </span>
+        <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+      </a>
+
+      <a class="link-btn" href="https://music.apple.com/" target="_blank" rel="noopener noreferrer">
+        <span class="btn-left">
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3h-6z"/>
+          </svg>
+          <span>Apple Music</span>
+        </span>
+        <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+      </a>
+
+      <a class="link-btn" href="https://music.youtube.com/" target="_blank" rel="noopener noreferrer">
+        <span class="btn-left">
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/>
+          </svg>
+          <span>YouTube Music</span>
+        </span>
+        <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+      </a>
+
+      <a class="link-btn" href="https://music.amazon.com/" target="_blank" rel="noopener noreferrer">
+        <span class="btn-left">
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+            <line x1="9" y1="9" x2="9.01" y2="9"/>
+            <line x1="15" y1="9" x2="15.01" y2="9"/>
+          </svg>
+          <span>Amazon Music</span>
+        </span>
+        <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+      </a>
+    </section>
+
+    <!-- Watch & Follow Section -->
+    <section class="section" aria-label="Watch and Follow">
+      <h2 class="section-title">Watch &amp; Follow</h2>
+
+      <a class="link-btn" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">
+        <span class="btn-left">
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.78 12 4.78 12 4.78s-5.93 0-7.64.46a2.75 2.75 0 0 0-1.94 1.95A28.7 28.7 0 0 0 2 12a28.7 28.7 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.46 7.64.46 7.64.46s5.93 0 7.64-.46a2.75 2.75 0 0 0 1.94-1.95A28.7 28.7 0 0 0 22 12a28.7 28.7 0 0 0-.42-4.81zM10 15.25v-6.5L15.5 12 10 15.25z"/>
+          </svg>
+          <span>
+            YouTube Playlists
+            <span class="btn-subtext">Full live sets, jams &amp; archives</span>
+          </span>
+        </span>
+        <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+      </a>
+
+      <a class="link-btn" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">
+        <span class="btn-left">
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M13.5 22v-8.25h2.77l.41-3.22H13.5V8.48c0-.93.26-1.56 1.59-1.56h1.7V4.04c-.29-.04-1.3-.13-2.48-.13-2.45 0-4.13 1.5-4.13 4.24v2.38H7.4v3.22h2.78V22h3.32z"/>
+          </svg>
+          <span>
+            Facebook Page
+            <span class="btn-subtext">Upcoming gigs &amp; show updates</span>
+          </span>
+        </span>
+        <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+      </a>
+
+      <a class="link-btn accent-border" href="mailto:booking@example.com?subject=Booking%20Inquiry%20-%20Gato%20Maestro">
+        <span class="btn-left">
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="2"/>
+            <path d="m22 7-10 7L2 7"/>
+          </svg>
+          <span>
+            Booking &amp; Contact
+            <span class="btn-subtext">Venues, private events &amp; inquiries</span>
+          </span>
+        </span>
+        <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+      </a>
+    </section>
+
+    <!-- Compact Footer -->
+    <footer>
+      <p>North Carolina</p>
+      <p>&copy; 2026 Gato Maestro</p>
+    </footer>
+  </main>
+</body>
+</html>
